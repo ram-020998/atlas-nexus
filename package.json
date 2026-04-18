@@ -1,0 +1,16 @@
+{
+  "name": "atlas-nexus",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Agent-native document management platform",
+  "scripts": {
+    "dev:api": "pnpm --filter @atlas-nexus/api dev",
+    "dev:web": "pnpm --filter @atlas-nexus/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
